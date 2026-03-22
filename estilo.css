@@ -1,0 +1,142 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ffe4ec, #fff0f5);
+    margin: 0;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    background: #ff9ecb;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+nav a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: white;
+    color: #ff69b4;
+}
+
+/* HERO */
+.hero {
+    padding: 60px;
+    background: #ffd6e8;
+    border-radius: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* GALERÍA */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px;
+}
+
+.galeria img {
+    width: 200px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* SECCIONES */
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* PRODUCTOS */
+.card {
+    background: #fff0f5;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 20px;
+    text-align: center;
+    width: 220px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+input, textarea {
+    width: 80%;
+    margin: 8px;
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid #ffc0cb;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+button {
+    background: #ff9ecb;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff69b4;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    background: #ff9ecb;
+    color: white;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}

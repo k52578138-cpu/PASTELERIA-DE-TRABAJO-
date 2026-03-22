@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+
+<h2>🔐 Panel del dueño</h2>
+
+<input type="password" id="pass" placeholder="Contraseña">
+<button onclick="entrar()">Entrar</button>
+
+<div id="panel" style="display:none;">
+    <h3>Pedidos:</h3>
+    <ul id="lista"></ul>
+</div>
+
+<script>
+function entrar(){
+    let pass = document.getElementById("pass").value;
+
+    if(pass === "1234"){ // contraseña
+        document.getElementById("panel").style.display = "block";
+
+        let pedidos = JSON.parse(localStorage.getItem("pedidos")) || [];
+        let lista = document.getElementById("lista");
+
+        pedidos.forEach(p => {
+            let li = document.createElement("li");
+            li.innerHTML = `${p.nombre} - ${p.pedido}`;
+            lista.appendChild(li);
+        });
+
+    } else {
+        alert("Contraseña incorrecta ❌");
+    }
+}
+</script>
+
+</body>
+</html>
